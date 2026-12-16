@@ -8,6 +8,8 @@ I'm a software engineer who builds web and mobile applications, from interactive
 
 My work spans full-stack development, real-time systems, payment integrations, and applications that connect mobile, web, and AI services.
 
+I'm also expanding my expertise in **cloud engineering**, with a focus on cloud architecture, infrastructure management, and deployment automation. I want to understand how applications are provisioned, deployed, monitored, and maintained in the cloud, building on my experience with Docker, Vercel, and managed services such as Supabase.
+
 ## What I work with
 
 ### Frontend & web
